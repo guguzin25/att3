@@ -36,6 +36,15 @@ public class Bolo extends Produto{
     }
 
 
+    public String toString(){
+
+        return "\n nota fiscale:"+
+               "\n sabor do bolob:"+getNome()+
+               "\n peso do bolo:"+getPeso()+
+               "\n valor total do pedido:"+getPreco();
+
+
+    }
     
 
     
